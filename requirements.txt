@@ -1,6 +1,8 @@
 pandas==2.2.2
+numpy
 scikit-learn
 matplotlib
 seaborn
 requests
 plotly
+jupyter
